@@ -1,0 +1,13 @@
+|gitmoji|意味|
+|:-:|:-:|
+|:art:|コードの改善|
+|:fire:|コード、ファイルの削除|
+|:bug:|バグの修正|
+|:sparkles:|新機能、コードの追加|
+|:construction:|進行中の作業|
+|:pencil2:|タイプミスの修正|
+|:poop:|改善が必要なコードの指摘|
+|:rewind:|変更を元に戻した|
+|:twisted_rightwards_arrows:|ブランチをマージした|
+|:truck:|ファイルの移動、名前の変更|
+|:see_no_evil:|gitignoreを追加、変更|
