@@ -2,8 +2,9 @@
 |:-:|:-:|:-:|
 |:art:|: art :|コードの改善|
 |:fire:|: fire :|コード、ファイルの削除|
-|:bug:|: bug :|バグの修正|
+|:bug:|: bug :|バグの修正、バグの報告|
 |:sparkles:|: sparkles :|新機能、コードの追加|
+|:pencil:|: pencil :|コメントの追加|
 |:construction:|: construction :|進行中の作業|
 |:pencil2:|: pencil2 :|タイプミスの修正|
 |:poop:|: poop :|改善が必要なコードの指摘|
